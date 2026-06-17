@@ -1,2 +1,9 @@
 -Projeto de Controle de Versões
+__________________________________________________________________________________________________________________________________________________
+
+(Projeto de Controle de Versões)
+Responsável: João Vitor Pereira Sussuarana
+Curso: Programador FullStack
+
+
 
