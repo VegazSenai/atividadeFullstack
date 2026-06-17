@@ -5,5 +5,10 @@ ________________________________________________________________________________
 Responsável: João Vitor Pereira Sussuarana
 Curso: Programador FullStack
 
+Cronograma:
+- Levantamento de requisitos
+- Desenvolvimento
+- Testes
+
 
 
